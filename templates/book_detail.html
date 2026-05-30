@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>{{ book.title }}</h1>
+
+    <p>Author: {{ book.author }}</p>
+
+    <p>Pages: {{ book.pages }}</p>
+
+    <p>Price: {{ book.price }}</p>
+
+    <a href="{% url 'book_update' book.pk %}">
+        Tahrirlash
+    </a>
+
+    <a href="{% url 'book_delete' book.pk %}">
+        O'chirish
+    </a>
+
+    <br><br>
+
+    <a href="{% url 'book_list' %}">
+        Ortga
+    </a>
+
+
+</body>
+</html>
